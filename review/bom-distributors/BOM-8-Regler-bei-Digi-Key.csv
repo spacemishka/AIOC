@@ -1,0 +1,4 @@
+﻿MPN,Designatoren,Stueck 1 Platine,Stueck 5 Platinen,LCSC-Nr (fuer JLC),Gehaeuse,Hinweis,Suchlink
+TLV77333PDQNR,"U1,U3",2,10,C22427618,X2SON-4 1x1,Drop-in zum UDFN-Footprint; bei Digi-Key/Arrow/Mouser/Farnell gelistet. Bestand bei Digi-Key bitte auf der Produktseite pruefen (Site blockt automatisierte Abfragen).,https://www.digikey.de/de/products/result?keywords=TLV77333PDQNR
+TPTLV77333PDQNR,"U1,U3",2,10,C55191455,DFN-4 1x1,"Tech-Public-Klon, gleiche Bauform; laut findchips NICHT bei westlichen Distributoren, nur LCSC/sekorm.",https://www.digikey.de/de/products/result?keywords=TPTLV77333PDQNR
+SGM2036-3.3YUDH4G/TR,"U1,U3",2,10,C81114,UTDFN-1x1-4L,"Fallback wie bisher, nur LCSC/JLC (14.349 Stueck).",https://www.lcsc.com/product-detail/C81114.html

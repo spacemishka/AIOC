@@ -1,0 +1,21 @@
+﻿Referenz,Anzahl,Wert,Herstellernummer (MPN),Hersteller,Gehaeuse,Digi-Key Bestellnummer,Link,Status,Hinweis
+"R1,R10,R11,R18,R19,R4",6,1.5K,0603WAF1501T5E,UNI-ROYAL(Uniroyal Elec),0603,RC0603FR-071K5L,https://www.digikey.de/de/products/detail/yageo/RC0603FR-071K5L/726864,ersatz,
+"R15,R17,R3,R8,R9",5,100R,0603WAF1000T5E,UNI-ROYAL(Uniroyal Elec),0603,RC0603FR-07100RL,https://www.digikey.de/de/products/detail/yageo/RC0603FR-07100RL/726888,ersatz,
+"C12,C15,C16,C3,C8,C9",6,100n,CC0603KRX7R9BB104,YAGEO,0603,2103082,https://www.digikey.sg/en/products/detail/yageo/CC0603KRX7R9BB104/2103082,exakt,
+"R12,R13",2,22R,0603WAF220JT5E,UNI-ROYAL(Uniroyal Elec),0603,ERJ-3EKF22R0V,https://www.digikey.de/de/products/detail/panasonic-industry/ERJ-3EKF22R0V/1746340,"ersatz: Panasonic 22 Ohm 1% 0603; Alternativen CRCW060322R0FKEA, RMCF0603FT22R0",
+"C1,C2",2,22p/NP0,CL10C220JB8NNNC,Samsung Electro-Mechanics,0603,,https://www.digikey.de/de/products/result?keywords=CL10C220JB8NNNC,nicht im Sortiment / nicht verifiziert,
+R2,1,4.7K,0603WAF4701T5E,UNI-ROYAL(Uniroyal Elec),0603,RC0603FR-074K7L,https://www.digikey.de/de/products/detail/yageo/RC0603FR-074K7L/727212,ersatz,
+C11,1,4.7n/NP0,0603B472K500NT,FH (Guangdong Fenghua Advanced Tech),0603,GRM1885C1H472JA01D,https://www.digikey.de/de/products/detail/murata-electronics/GRM1885C1H472JA01D/4421616,"ersatz: Murata C0G/NP0 4,7nF 50V 5% (passt zum Schaltplanwert NP0); X7R-Alternativen GRM188R71H472KA01D, C0603C472K5RACTU",
+"C10,C13,C14,C4,C5,C6,C7",7,4.7u/10V/X5R,CL10A475KO8NNNC,Samsung Electro-Mechanics,0603,3887442,https://www.digikey.co.uk/en/products/detail/samsung-electro-mechanics/CL10A475KO8NNNC/3887442,exakt,
+"R14,R16,R5,R6,R7",5,5.1K,0603WAF5101T5E,UNI-ROYAL(Uniroyal Elec),0603,RC0603FR-075K1L,https://www.digikey.de/de/products/detail/yageo/RC0603FR-075K1L/727268,ersatz,
+"FB1,FB2",2,600R@100MHz,GZ1608D601TF,Sunlord,0603,BLM18AG601SN1D,https://www.digikey.de/de/products/detail/murata-electronics/BLM18AG601SN1D/584225,"ersatz: Murata 600R@100MHz 0603 500mA 350mOhm; Alternativen BLM18KG601SN1D, MI0603J601R-10",
+Y1,1,8MHz/20pF,X50328MSB2GI,YXC Crystal Oscillators,SMD5032-2P,ECS-80-20-18-TR,https://www.digikey.de/de/products/detail/ecs-inc/ECS-80-20-18-TR/813094,"ersatz: ECS 8MHz 20pF 5,0x3,2mm +-30ppm; Alternative QT532G-8.000MBBK-T","XG1EL89CSI-111YLC-8M (C5280575) ist technisch dasselbe Bauteil (YXC, 8 MHz, 20 pF, 5032, 2 Pads, +-10/20 ppm), aber Extended. C115962 ist Base - kein Zusatzentgelt, 510.000 Stueck."
+Q1,1,BC847BS,"BC847BS,115",Nexperia,TSSOP-6,763239,https://www.digikey.com/en/products/detail/nexperia-usa-inc/BC847BS-115/763239,exakt,
+J2,1,Conn_01x07_Male,,,PinHeader_1x07_P1.27mm_Vertical,,https://www.digikey.de/de/products/result?keywords=pin+header+1.27mm+7+pin,nicht im Sortiment / nicht verifiziert,"Stiftleiste 1x07 RM 1,27 mm THT - kein MPN im Projekt, Handloetung."
+D1,1,GREEN,19-217/GHC-YN1P2B18X/6T,Everlight Elec,0603,19-217/GHC-YN1P2B18X/6T,https://www.digikey.de/de/products/result?keywords=19-217%2FGHC-YN1P2B18X%2F6T,exakt,"JLC-Bestand 0 - Ersatz noetig (gruene 0603-LED, z.B. Lite-On LTST-C191KGKT)."
+"D3,D4",2,N.M.,,,LED_0603_1608Metric,,,kein Bauteil / nicht bestueckt,N.M. - nicht bestueckt.
+D2,1,RED,KT-0603R,Hubei KENTO Elec,0603,LTST-C191KRKT,https://www.digikey.de/de/products/detail/liteon/LTST-C191KRKT/386837,ersatz,
+"U1,U3",2,SGM2036-3.3,SGM2036-3.3YUDH4G/TR,SGMICRO,UTDFN-1x1-4L,,https://www.digikey.de/de/products/result?keywords=SGM2036-3.3YUDH4G%2FTR,nicht im Sortiment / nicht verifiziert,
+U2,1,STM32F373CBTx,STM32F373CBT6,STMicroelectronics,LQFP-48(7x7),,https://www.digikey.de/de/products/result?keywords=STM32F373CBT6,nicht im Sortiment / nicht verifiziert,Achtung: Projekt-BOM/CPL fuehren C94046 = STM32F302CBT6 (falscher Typ). Richtige Nummer C1337334 = STM32F373CBT6.
+"H1,H2",2,ToolingHole,,,TOOLING-HOLE,,,kein Bauteil / nicht bestueckt,"Tooling-Hole, kein Bauteil."
+J1,1,USB4105-GF-A,GT-USB-7010ASV,G-Switch,SMD,USB4085-GF-A,https://www.digikey.de/de/products/detail/gct/USB4085-GF-A/9859662,ersatz: GCT 16-Pin USB-C,"Wertfeld im Projekt sagt USB4105-GF-A, die LCSC-Nummer C2988369 ist GT-USB-7010ASV."

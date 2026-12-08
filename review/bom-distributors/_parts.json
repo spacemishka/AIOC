@@ -1,0 +1,459 @@
+[
+ {
+  "refs": [
+   "R1",
+   "R10",
+   "R11",
+   "R18",
+   "R19",
+   "R4"
+  ],
+  "qty": 6,
+  "value": "1.5K",
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C22843",
+  "mpn": "0603WAF1501T5E",
+  "brand": "UNI-ROYAL(Uniroyal Elec)",
+  "package": "0603",
+  "stock": 2775639,
+  "price": 0.002,
+  "tier": "base",
+  "desc": "-55℃~+155℃ 1.5kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+  "dk": null,
+  "tme": {
+   "symbol": "0603waf1501t5e",
+   "url": "https://www.tme.com/us/en-us/details/0603waf1501t5e/smd-resistors/royalohm/"
+  },
+  "arrow": null
+ },
+ {
+  "refs": [
+   "R15",
+   "R17",
+   "R3",
+   "R8",
+   "R9"
+  ],
+  "qty": 5,
+  "value": "100R",
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C22775",
+  "mpn": "0603WAF1000T5E",
+  "brand": "UNI-ROYAL(Uniroyal Elec)",
+  "package": "0603",
+  "stock": 10316419,
+  "price": 0.0019,
+  "tier": "base",
+  "desc": "-55℃~+155℃ 100mW 100Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+  "dk": null,
+  "tme": {
+   "symbol": "0603waf1000t5e",
+   "url": "https://www.tme.com/us/en-us/details/0603waf1000t5e/smd-resistors/royalohm/"
+  },
+  "arrow": null
+ },
+ {
+  "refs": [
+   "C12",
+   "C15",
+   "C16",
+   "C3",
+   "C8",
+   "C9"
+  ],
+  "qty": 6,
+  "value": "100n",
+  "footprint": "C_0603_1608Metric",
+  "lcsc": "C14663",
+  "mpn": "CC0603KRX7R9BB104",
+  "brand": "YAGEO",
+  "package": "0603",
+  "stock": 52969929,
+  "price": 0.0049,
+  "tier": "base",
+  "desc": "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+  "dk": {
+   "pn": "2103082",
+   "mpn_url": "CC0603KRX7R9BB104",
+   "url": "https://www.digikey.sg/en/products/detail/yageo/CC0603KRX7R9BB104/2103082"
+  },
+  "tme": {
+   "symbol": "cc0603krx7r9bb104",
+   "url": "https://www.tme.com/us/en-us/details/cc0603krx7r9bb104/mlcc-smd-capacitors/yageo/"
+  },
+  "arrow": {
+   "mpn": "cc0603krx7r9bb104",
+   "url": "https://www.arrow.com/en/products/cc0603krx7r9bb104/yageo.html"
+  }
+ },
+ {
+  "refs": [
+   "R12",
+   "R13"
+  ],
+  "qty": 2,
+  "value": "22R",
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C23345",
+  "mpn": "0603WAF220JT5E",
+  "brand": "UNI-ROYAL(Uniroyal Elec)",
+  "package": "0603",
+  "stock": 4795397,
+  "price": 0.0017,
+  "tier": "base",
+  "desc": "-55℃~+155℃ 100mW 22Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+  "dk": null,
+  "tme": {
+   "symbol": "0603waf220jt5e",
+   "url": "https://www.tme.com/ca/en/details/0603waf220jt5e/smd-resistors/royalohm/"
+  },
+  "arrow": null
+ },
+ {
+  "refs": [
+   "C1",
+   "C2"
+  ],
+  "qty": 2,
+  "value": "22p/NP0",
+  "footprint": "C_0603_1608Metric",
+  "lcsc": "C1653",
+  "mpn": "CL10C220JB8NNNC",
+  "brand": "Samsung Electro-Mechanics",
+  "package": "0603",
+  "stock": 2837220,
+  "price": 0.0089,
+  "tier": "base",
+  "desc": "22pF 50V C0G ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+  "dk": null,
+  "tme": {
+   "symbol": "cl10c220jb8nnnc",
+   "url": "https://www.tme.com/us/en-us/details/cl10c220jb8nnnc/mlcc-smd-capacitors/samsung/"
+  },
+  "arrow": null
+ },
+ {
+  "refs": [
+   "R2"
+  ],
+  "qty": 1,
+  "value": "4.7K",
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C23162",
+  "mpn": "0603WAF4701T5E",
+  "brand": "UNI-ROYAL(Uniroyal Elec)",
+  "package": "0603",
+  "stock": 16139408,
+  "price": 0.0028,
+  "tier": "base",
+  "desc": "-55℃~+155℃ 100mW 4.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+  "dk": null,
+  "tme": {
+   "symbol": "0603waf4701t5e",
+   "url": "https://www.tme.com/us/en-us/details/0603waf4701t5e/smd-resistors/royalohm/"
+  },
+  "arrow": null
+ },
+ {
+  "refs": [
+   "C11"
+  ],
+  "qty": 1,
+  "value": "4.7n/NP0",
+  "footprint": "C_0603_1608Metric",
+  "lcsc": "C53987",
+  "mpn": "0603B472K500NT",
+  "brand": "FH (Guangdong Fenghua Advanced Tech)",
+  "package": "0603",
+  "stock": 868969,
+  "price": 0.0045,
+  "tier": "base",
+  "desc": "4.7nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+  "dk": null,
+  "tme": null,
+  "arrow": null
+ },
+ {
+  "refs": [
+   "C10",
+   "C13",
+   "C14",
+   "C4",
+   "C5",
+   "C6",
+   "C7"
+  ],
+  "qty": 7,
+  "value": "4.7u/10V/X5R",
+  "footprint": "C_0603_1608Metric",
+  "lcsc": "C19666",
+  "mpn": "CL10A475KO8NNNC",
+  "brand": "Samsung Electro-Mechanics",
+  "package": "0603",
+  "stock": 3312887,
+  "price": 0.015,
+  "tier": "base",
+  "desc": "16V 4.7uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+  "dk": {
+   "pn": "3887442",
+   "mpn_url": "CL10A475KO8NNNC",
+   "url": "https://www.digikey.co.uk/en/products/detail/samsung-electro-mechanics/CL10A475KO8NNNC/3887442"
+  },
+  "tme": {
+   "symbol": "cl10a475ko8nnnc",
+   "url": "https://www.tme.com/us/en-us/details/cl10a475ko8nnnc/mlcc-smd-capacitors/samsung/"
+  },
+  "arrow": {
+   "mpn": "cl10a475ko8nnnc",
+   "url": "https://www.arrow.com/en/products/cl10a475ko8nnnc/samsung-electro-mechanics.html"
+  }
+ },
+ {
+  "refs": [
+   "R14",
+   "R16",
+   "R5",
+   "R6",
+   "R7"
+  ],
+  "qty": 5,
+  "value": "5.1K",
+  "footprint": "R_0603_1608Metric",
+  "lcsc": "C23186",
+  "mpn": "0603WAF5101T5E",
+  "brand": "UNI-ROYAL(Uniroyal Elec)",
+  "package": "0603",
+  "stock": 18806615,
+  "price": 0.0015,
+  "tier": "base",
+  "desc": "-55℃~+155℃ 100mW 5.1kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+  "dk": null,
+  "tme": {
+   "symbol": "0603waf5101t5e",
+   "url": "https://www.tme.com/us/en-us/details/0603waf5101t5e/smd-resistors/royalohm/"
+  },
+  "arrow": null
+ },
+ {
+  "refs": [
+   "FB1",
+   "FB2"
+  ],
+  "qty": 2,
+  "value": "600R@100MHz",
+  "footprint": "L_0603_1608Metric",
+  "lcsc": "C1002",
+  "mpn": "GZ1608D601TF",
+  "brand": "Sunlord",
+  "package": "0603",
+  "stock": 1382048,
+  "price": 0.0105,
+  "tier": "base",
+  "desc": "-55℃~+125℃ 1 200mA 450mΩ 600Ω@100MHz ±25% 0603 Ferrite Beads ROHS",
+  "dk": {
+   "pn": "14120345",
+   "mpn_url": "GZ1608D601TF",
+   "url": "https://www.digikey.co.uk/en/products/detail/shenzhen-sunlord-electronics-co-ltd/GZ1608D601TF/14120345"
+  },
+  "tme": null,
+  "arrow": null
+ },
+ {
+  "refs": [
+   "Y1"
+  ],
+  "qty": 1,
+  "value": "8MHz/20pF",
+  "footprint": "Crystal_SMD_5032-2Pin_5.0x3.2mm",
+  "lcsc": "C115962",
+  "mpn": "X50328MSB2GI",
+  "brand": "YXC Crystal Oscillators",
+  "package": "SMD5032-2P",
+  "stock": 510013,
+  "price": 0.2464,
+  "tier": "base",
+  "desc": "-40℃~+85℃ 20pF 80Ω 8MHz Crystal Oscillator ±10ppm ±20ppm SMD5032-2P Crystals ROHS",
+  "dk": null,
+  "tme": null,
+  "arrow": null
+ },
+ {
+  "refs": [
+   "Q1"
+  ],
+  "qty": 1,
+  "value": "BC847BS",
+  "footprint": "SOT-363_SC-70-6",
+  "lcsc": "C8653",
+  "mpn": "BC847BS,115",
+  "brand": "Nexperia",
+  "package": "TSSOP-6",
+  "stock": 2803,
+  "price": 0.0941,
+  "tier": "expand",
+  "desc": "-65℃~+150℃ 100MHz 100mA 15nA 2 NPN 200 300mV 300mW 45V 5V NPN Standalone TSSOP-6 Bipolar (BJT) ROHS",
+  "dk": {
+   "pn": "763239",
+   "mpn_url": "BC847BS-115",
+   "url": "https://www.digikey.com/en/products/detail/nexperia-usa-inc/BC847BS-115/763239"
+  },
+  "tme": {
+   "symbol": "bc847bs.115",
+   "url": "https://www.tme.com/us/en-us/details/bc847bs.115/npn-smd-transistors/nexperia/bc847bs-115/"
+  },
+  "arrow": null
+ },
+ {
+  "refs": [
+   "J2"
+  ],
+  "qty": 1,
+  "value": "Conn_01x07_Male",
+  "footprint": "PinHeader_1x07_P1.27mm_Vertical",
+  "lcsc": "",
+  "mpn": "",
+  "brand": "",
+  "package": "PinHeader_1x07_P1.27mm_Vertical",
+  "stock": "",
+  "price": "",
+  "tier": "",
+  "desc": ""
+ },
+ {
+  "refs": [
+   "D1"
+  ],
+  "qty": 1,
+  "value": "GREEN",
+  "footprint": "LED_0603_1608Metric",
+  "lcsc": "C2986031",
+  "mpn": "19-217/GHC-YN1P2B18X/6T",
+  "brand": "Everlight Elec",
+  "package": "0603",
+  "stock": 18711,
+  "price": 0.0435,
+  "tier": "expand",
+  "desc": "Emerald Green 520-535 nm, 57-72 mcd, 120°, 0603 — gleiche Serie wie das Original",
+  "dk": {
+   "pn": "2691515",
+   "mpn_url": "19-217-GHC-YR1S2-3T",
+   "url": "https://www.digikey.com.au/en/products/detail/everlight-electronics-co-ltd/19-217-GHC-YR1S2-3T/2691515"
+  },
+  "tme": null,
+  "arrow": null
+ },
+ {
+  "refs": [
+   "D3",
+   "D4"
+  ],
+  "qty": 2,
+  "value": "N.M.",
+  "footprint": "LED_0603_1608Metric",
+  "lcsc": "",
+  "mpn": "",
+  "brand": "",
+  "package": "LED_0603_1608Metric",
+  "stock": "",
+  "price": "",
+  "tier": "",
+  "desc": ""
+ },
+ {
+  "refs": [
+   "D2"
+  ],
+  "qty": 1,
+  "value": "RED",
+  "footprint": "LED_0603_1608Metric",
+  "lcsc": "C2286",
+  "mpn": "KT-0603R",
+  "brand": "Hubei KENTO Elec",
+  "package": "0603",
+  "stock": 8763682,
+  "price": 0.0077,
+  "tier": "base",
+  "desc": "-40℃~+85℃ 1.6mm x 0.8mm square LED 1.8V~2.4V 120° 20mA 300mcd 40mW 615nm~630nm 645nm Discrete Diode Red Water Clear 0603 LED Indication - Discrete ROHS",
+  "dk": null,
+  "tme": null,
+  "arrow": null
+ },
+ {
+  "refs": [
+   "U1",
+   "U3"
+  ],
+  "qty": 2,
+  "value": "SGM2036-3.3",
+  "footprint": "UDFN-4-1EP_1x1mm_P0.65mm_EP0.48x0.48mm",
+  "lcsc": "C81114",
+  "mpn": "SGM2036-3.3YUDH4G/TR",
+  "brand": "SGMICRO",
+  "package": "UTDFN-1x1-4L",
+  "stock": 14349,
+  "price": 0.2601,
+  "tier": "expand",
+  "desc": "-40℃~+85℃ 1 190mV@(300mA) 200uVrms 20uA 3.3V 300mA 5.5V 80dB@(1kHz) Fixed Over Temperature Protection、Enable、Short Circuit Protection Positive UTDFN-1x1-4L Voltage Regulators - Lin",
+  "dk": null,
+  "tme": null,
+  "arrow": null
+ },
+ {
+  "refs": [
+   "U2"
+  ],
+  "qty": 1,
+  "value": "STM32F373CBTx",
+  "footprint": "LQFP-48_7x7mm_P0.5mm",
+  "lcsc": "C1337334",
+  "mpn": "STM32F373CBT6",
+  "brand": "STMicroelectronics",
+  "package": "LQFP-48(7x7)",
+  "stock": 445,
+  "price": 5.2443,
+  "tier": "Extended",
+  "desc": "ARM Cortex-M4F MCU, 128 kB Flash, 16-bit SDADC — LQFP-48",
+  "dk": null,
+  "tme": {
+   "symbol": "stm32f302cbt6",
+   "url": "https://www.tme.com/us/en-us/details/stm32f302cbt6/st-microcontrollers/stmicroelectronics/"
+  },
+  "arrow": null
+ },
+ {
+  "refs": [
+   "H1",
+   "H2"
+  ],
+  "qty": 2,
+  "value": "ToolingHole",
+  "footprint": "TOOLING-HOLE",
+  "lcsc": "",
+  "mpn": "",
+  "brand": "",
+  "package": "TOOLING-HOLE",
+  "stock": "",
+  "price": "",
+  "tier": "",
+  "desc": ""
+ },
+ {
+  "refs": [
+   "J1"
+  ],
+  "qty": 1,
+  "value": "USB4105-GF-A",
+  "footprint": "USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
+  "lcsc": "C2988369",
+  "mpn": "GT-USB-7010ASV",
+  "brand": "G-Switch",
+  "package": "SMD",
+  "stock": 57027,
+  "price": 0.0883,
+  "tier": "expand",
+  "desc": "-40℃~+85℃ 1 1.68mm 10,000 Cycles 16P 24V 3A 7.35mm Black Female Surface Mount, Right Angle Type-C USB 2.0 SMD USB Connectors ROHS",
+  "dk": null,
+  "tme": null,
+  "arrow": null
+ }
+]

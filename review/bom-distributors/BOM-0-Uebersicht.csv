@@ -1,0 +1,21 @@
+Referenz,Anzahl,Wert,Herstellernummer (MPN),Hersteller,Gehaeuse,LCSC,Lager JLC,Hinweis,Digi-Key,TME,Arrow
+"R1,R10,R11,R18,R19,R4",6,1.5K,0603WAF1501T5E,UNI-ROYAL(Uniroyal Elec),0603,C22843,2775639,,RC0603FR-071K5L (ersatz),0603WAF1501T5E (exakt),-
+"R15,R17,R3,R8,R9",5,100R,0603WAF1000T5E,UNI-ROYAL(Uniroyal Elec),0603,C22775,10316419,,RC0603FR-07100RL (ersatz),0603WAF1000T5E (exakt),-
+"C12,C15,C16,C3,C8,C9",6,100n,CC0603KRX7R9BB104,YAGEO,0603,C14663,52969929,,2103082 (exakt),CC0603KRX7R9BB104 (exakt),CC0603KRX7R9BB104 (exakt)
+"R12,R13",2,22R,0603WAF220JT5E,UNI-ROYAL(Uniroyal Elec),0603,C23345,4795397,,ERJ-3EKF22R0V (ersatz),0603WAF220JT5E (exakt),-
+"C1,C2",2,22p/NP0,CL10C220JB8NNNC,Samsung Electro-Mechanics,0603,C1653,2837220,,-,CL10C220JB8NNNC (exakt),-
+R2,1,4.7K,0603WAF4701T5E,UNI-ROYAL(Uniroyal Elec),0603,C23162,16139408,,RC0603FR-074K7L (ersatz),0603WAF4701T5E (exakt),-
+C11,1,4.7n/NP0,0603B472K500NT,FH (Guangdong Fenghua Advanced Tech),0603,C53987,868969,,GRM1885C1H472JA01D (ersatz),CL10B472KB8NNNC (exakt),-
+"C10,C13,C14,C4,C5,C6,C7",7,4.7u/10V/X5R,CL10A475KO8NNNC,Samsung Electro-Mechanics,0603,C19666,3312887,,3887442 (exakt),CL10A475KO8NNNC (exakt),CL10A475KO8NNNC (exakt)
+"R14,R16,R5,R6,R7",5,5.1K,0603WAF5101T5E,UNI-ROYAL(Uniroyal Elec),0603,C23186,18806615,,RC0603FR-075K1L (ersatz),0603WAF5101T5E (exakt),-
+"FB1,FB2",2,600R@100MHz,GZ1608D601TF,Sunlord,0603,C1002,1382048,,BLM18AG601SN1D (ersatz),MMZ1608B601CTDH5 (ersatz),-
+Y1,1,8MHz/20pF,X50328MSB2GI,YXC Crystal Oscillators,SMD5032-2P,C115962,510013,"XG1EL89CSI-111YLC-8M (C5280575) ist technisch dasselbe Bauteil (YXC, 8 MHz, 20 pF, 5032, 2 Pads, +-10/20 ppm), aber Extended. C115962 ist Base - kein Zusatzentgelt, 510.000 Stueck.",ECS-80-20-18-TR (ersatz),532S-8.000MAAK-T (ersatz),-
+Q1,1,BC847BS,"BC847BS,115",Nexperia,TSSOP-6,C8653,2803,,763239 (exakt),"BC847BS,115 (exakt)",-
+J2,1,Conn_01x07_Male,,,PinHeader_1x07_P1.27mm_Vertical,,,"Stiftleiste 1x07 RM 1,27 mm THT - kein MPN im Projekt, Handloetung.",-,-,-
+D1,1,GREEN,19-217/GHC-YN1P2B18X/6T,Everlight Elec,0603,C2986031,18711,"JLC-Bestand 0 - Ersatz noetig (gruene 0603-LED, z.B. Lite-On LTST-C191KGKT).",19-217/GHC-YN1P2B18X/6T (exakt),LTST-C190KGKT (ersatz),-
+"D3,D4",2,N.M.,,,LED_0603_1608Metric,,,N.M. - nicht bestueckt.,-,-,-
+D2,1,RED,KT-0603R,Hubei KENTO Elec,0603,C2286,8763682,,LTST-C191KRKT (ersatz),LTST-C190KRKT (ersatz),-
+"U1,U3",2,SGM2036-3.3,SGM2036-3.3YUDH4G/TR,SGMICRO,UTDFN-1x1-4L,C81114,14349,,-,SGM2036-3.3YN5G/TR (ersatz),SGM2036-ADJYN5G/TR (ersatz)
+U2,1,STM32F373CCTx,STM32F373CCT6,STMicroelectronics,LQFP-48(7x7),C89403,170,"Haupttyp seit 18.11.2026: TME fuehrt nur den CCT6, LCSC 170 Stueck. Pin- und footprintgleich zum CBT6, nur doppelter Flash (SRAM unveraendert 32 kB). Alte Nummer C1337334 (CBT6) bleibt als Alternative guenstiger. | AliExpress: beide Varianten 3,29 EUR (Nutzerangabe 23.11.2026) — deutlich billiger als LCSC, aber Graumarkt: Marking/Datumscode pruefen, Flash-Groesse und Device-ID 0x432 auslesen. JLC bestueckt keine selbst gelieferten Teile -> U2 dann handloeten (LQFP-48, 0,5 mm).",-,STM32F373CCT6 (Haupttyp),-
+"H1,H2",2,ToolingHole,,,TOOLING-HOLE,,,"Tooling-Hole, kein Bauteil.",-,-,-
+J1,1,USB4105-GF-A,GT-USB-7010ASV,G-Switch,SMD,C2988369,57027,"Wertfeld im Projekt sagt USB4105-GF-A, die LCSC-Nummer C2988369 ist GT-USB-7010ASV.",USB4085-GF-A (ersatz),USB4105-GF-A (exakt),-

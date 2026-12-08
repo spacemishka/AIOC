@@ -1,0 +1,17 @@
+TME-Symbol,Anzahl 1 Platine,Anzahl 5 Platinen,Designatoren,Wert,Original-MPN (LCSC),Status,Link,Yageo-Fallback
+0603WAF1000T5E,5,25,"R15,R17,R3,R8,R9",100R,0603WAF1000T5E,exakt,https://www.tme.com/us/en-us/details/0603waf1000t5e/smd-resistors/royalohm/,RC0603FR-07100RL
+0603WAF1501T5E,6,30,"R1,R10,R11,R18,R19,R4",1.5K,0603WAF1501T5E,exakt,https://www.tme.com/us/en-us/details/0603waf1501t5e/smd-resistors/royalohm/,RC0603FR-071K5L
+0603WAF220JT5E,2,10,"R12,R13",22R,0603WAF220JT5E,exakt,https://www.tme.com/ca/en/details/0603waf220jt5e/smd-resistors/royalohm/,RC0603FR-0722RL
+0603WAF5101T5E,5,25,"R14,R16,R5,R6,R7",5.1K,0603WAF5101T5E,exakt,https://www.tme.com/us/en-us/details/0603waf5101t5e/smd-resistors/royalohm/,AC0603FR-075K1L (AEC-Q200) / RC0603FR-075K1L
+"BC847BS,115",1,5,Q1,BC847BS,"BC847BS,115",exakt,https://www.tme.com/us/en-us/details/bc847bs.115/npn-smd-transistors/nexperia/bc847bs-115/,
+C1608C0G1H472J080AA,1,5,C11,4.7n/NP0,0603B472K500NT,"ersatz: TDK C0G/NP0 4,7nF 50V +-5% (Schaltplanwert NP0); X7R-Alternative 0603B472K500CT",https://www.tme.eu/en/details/c1608c0g1h472jaa/mlcc-smd-capacitors/tdk/c1608c0g1h472j080aa/,
+CC0603KRX7R9BB104,6,30,"C12,C15,C16,C3,C8,C9",100n,CC0603KRX7R9BB104,exakt,https://www.tme.com/us/en-us/details/cc0603krx7r9bb104/mlcc-smd-capacitors/yageo/,
+CL10A475KO8NNNC,7,35,"C10,C13,C14,C4,C5,C6,C7",4.7u/10V/X5R,CL10A475KO8NNNC,exakt,https://www.tme.com/us/en-us/details/cl10a475ko8nnnc/mlcc-smd-capacitors/samsung/,
+CL10C220JB8NNNC,2,10,"C1,C2",22p/NP0,CL10C220JB8NNNC,exakt,https://www.tme.com/us/en-us/details/cl10c220jb8nnnc/mlcc-smd-capacitors/samsung/,
+CRCW06034K70FKEA,1,5,R2,4.7K,0603WAF4701T5E,"ersatz: Vishay 4,7k 1% 100ppm 0,1W 0603 (bei TME verfuegbar)",https://www.tme.eu/dk/en/details/crcw06034k70fkea/smd-resistors/vishay,RC0603FR-074K7L
+LTST-C190KGKT,1,5,D1,GREEN,19-217/GHC-YN1P2B18X/6T,"ersatz: Lite-On 0603 gruen, gleiche Serie wie die rote LED",https://www.tme.eu/de/details/ltst-c190kgkt/smd-colour-leds/liteon/,
+LTST-C190KRKT,1,5,D2,RED,KT-0603R,"ersatz: Lite-On 0603 rot, gleiche Serie wie die gruene LED",https://www.tme.eu/de/details/ltst-c190krkt/smd-colour-leds/liteon/,
+MMZ1608B601CTDH5,2,10,"FB1,FB2",600R@100MHz,GZ1608D601TF,ersatz: TDK 600R@100MHz 0603 500mA,https://www.tme.eu/de/details/mmz1608b601ctdh5/ferrite-beads/tdk/,
+QT532G-8.000MDHK-T,1,5,Y1,8MHz/20pF,X50328MSB2GI,"ersatz: QST 8MHz 20pF 5032 +-30ppm, 1,2mm hoch (QT532S waere 0,9mm, aber 0 Bestand)",https://www.tme.eu/en/details/532g-8.000mdhk-t/resonators-and-generators/qst/qt532g-8-000mdhk-t/,
+STM32F373CCT6,1,5,U2,STM32F373CCTx,STM32F373CCT6,"Haupttyp: 256 kB Flash statt 128 kB, LQFP-48 pinkompatibel",https://www.tme.eu/de/details/stm32f373cct6/st-microcontrollers/stmicroelectronics/,
+USB4105-GF-A,1,5,J1,USB4105-GF-A,GT-USB-7010ASV,"exakt: GCT USB4105, passt zum Footprint USB_C_Receptacle_GCT_USB4105-xx-A",https://www.tme.eu/de/details/usb4105-gf-a/usb-ieee1394-connectors/gct/,

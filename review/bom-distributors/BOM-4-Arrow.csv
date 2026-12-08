@@ -1,0 +1,21 @@
+﻿Referenz,Anzahl,Wert,Herstellernummer (MPN),Hersteller,Gehaeuse,Arrow Bestellnummer,Link,Status,Hinweis
+"R1,R10,R11,R18,R19,R4",6,1.5K,0603WAF1501T5E,UNI-ROYAL(Uniroyal Elec),0603,,https://www.arrow.com/en/search?q=0603WAF1501T5E,nicht im Sortiment / nicht verifiziert,
+"R15,R17,R3,R8,R9",5,100R,0603WAF1000T5E,UNI-ROYAL(Uniroyal Elec),0603,,https://www.arrow.com/en/search?q=0603WAF1000T5E,nicht im Sortiment / nicht verifiziert,
+"C12,C15,C16,C3,C8,C9",6,100n,CC0603KRX7R9BB104,YAGEO,0603,CC0603KRX7R9BB104,https://www.arrow.com/en/products/cc0603krx7r9bb104/yageo.html,exakt,
+"R12,R13",2,22R,0603WAF220JT5E,UNI-ROYAL(Uniroyal Elec),0603,,https://www.arrow.com/en/search?q=0603WAF220JT5E,nicht im Sortiment / nicht verifiziert,
+"C1,C2",2,22p/NP0,CL10C220JB8NNNC,Samsung Electro-Mechanics,0603,,https://www.arrow.com/en/search?q=CL10C220JB8NNNC,nicht im Sortiment / nicht verifiziert,
+R2,1,4.7K,0603WAF4701T5E,UNI-ROYAL(Uniroyal Elec),0603,,https://www.arrow.com/en/search?q=0603WAF4701T5E,nicht im Sortiment / nicht verifiziert,
+C11,1,4.7n/NP0,0603B472K500NT,FH (Guangdong Fenghua Advanced Tech),0603,,https://www.arrow.com/en/search?q=0603B472K500NT,nicht im Sortiment / nicht verifiziert,
+"C10,C13,C14,C4,C5,C6,C7",7,4.7u/10V/X5R,CL10A475KO8NNNC,Samsung Electro-Mechanics,0603,CL10A475KO8NNNC,https://www.arrow.com/en/products/cl10a475ko8nnnc/samsung-electro-mechanics.html,exakt,
+"R14,R16,R5,R6,R7",5,5.1K,0603WAF5101T5E,UNI-ROYAL(Uniroyal Elec),0603,,https://www.arrow.com/en/search?q=0603WAF5101T5E,nicht im Sortiment / nicht verifiziert,
+"FB1,FB2",2,600R@100MHz,GZ1608D601TF,Sunlord,0603,,https://www.arrow.com/en/search?q=GZ1608D601TF,nicht im Sortiment / nicht verifiziert,
+Y1,1,8MHz/20pF,X50328MSB2GI,YXC Crystal Oscillators,SMD5032-2P,,https://www.arrow.com/en/search?q=X50328MSB2GI,nicht im Sortiment / nicht verifiziert,"XG1EL89CSI-111YLC-8M (C5280575) ist technisch dasselbe Bauteil (YXC, 8 MHz, 20 pF, 5032, 2 Pads, +-10/20 ppm), aber Extended. C115962 ist Base - kein Zusatzentgelt, 510.000 Stueck."
+Q1,1,BC847BS,"BC847BS,115",Nexperia,TSSOP-6,,https://www.arrow.com/en/search?q=BC847BS%2C115,nicht im Sortiment / nicht verifiziert,
+J2,1,Conn_01x07_Male,,,PinHeader_1x07_P1.27mm_Vertical,,https://www.arrow.com/en/search?q=pin+header+1.27mm+7+pin,nicht im Sortiment / nicht verifiziert,"Stiftleiste 1x07 RM 1,27 mm THT - kein MPN im Projekt, Handloetung."
+D1,1,GREEN,19-217/GHC-YN1P2B18X/6T,Everlight Elec,0603,,https://www.arrow.com/en/search?q=19-217%2FGHC-YN1P2B18X%2F6T,nicht im Sortiment / nicht verifiziert,"JLC-Bestand 0 - Ersatz noetig (gruene 0603-LED, z.B. Lite-On LTST-C191KGKT)."
+"D3,D4",2,N.M.,,,LED_0603_1608Metric,,,kein Bauteil / nicht bestueckt,N.M. - nicht bestueckt.
+D2,1,RED,KT-0603R,Hubei KENTO Elec,0603,,https://www.arrow.com/en/search?q=KT-0603R,nicht im Sortiment / nicht verifiziert,
+"U1,U3",2,SGM2036-3.3,SGM2036-3.3YUDH4G/TR,SGMICRO,UTDFN-1x1-4L,SGM2036-ADJYN5G/TR,https://www.arrow.com/en/products/sgm2036-adjyn5gtr/sg-micro-corp.html,"ersatz: einstellbar, SOT-23-5",
+U2,1,STM32F373CBTx,STM32F373CBT6,STMicroelectronics,LQFP-48(7x7),,https://www.arrow.com/en/search?q=STM32F373CBT6,nicht im Sortiment / nicht verifiziert,Achtung: Projekt-BOM/CPL fuehren C94046 = STM32F302CBT6 (falscher Typ). Richtige Nummer C1337334 = STM32F373CBT6.
+"H1,H2",2,ToolingHole,,,TOOLING-HOLE,,,kein Bauteil / nicht bestueckt,"Tooling-Hole, kein Bauteil."
+J1,1,USB4105-GF-A,GT-USB-7010ASV,G-Switch,SMD,,https://www.arrow.com/en/search?q=GT-USB-7010ASV,nicht im Sortiment / nicht verifiziert,"Wertfeld im Projekt sagt USB4105-GF-A, die LCSC-Nummer C2988369 ist GT-USB-7010ASV."

@@ -1,0 +1,7 @@
+si SWD
+speed 1000
+device STM32F373CC
+connect
+mem 0x08000000, 16
+mem 0x1FFFF7CC, 4
+qc

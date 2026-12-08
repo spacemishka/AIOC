@@ -1,0 +1,4 @@
+﻿Referenz,Anzahl,Wert,Gehaeuse,LCSC,Lager (JLC),Preis USD,JLC-Typ,Beschreibung,Hinweis
+J2,1,Conn_01x07_Male,PinHeader_1x07_P1.27mm_Vertical,,,,,,"Stiftleiste 1x07 RM 1,27 mm THT - kein MPN im Projekt, Handloetung."
+"D3,D4",2,N.M.,LED_0603_1608Metric,,,,,,N.M. - nicht bestueckt.
+"H1,H2",2,ToolingHole,TOOLING-HOLE,,,,,,"Tooling-Hole, kein Bauteil."

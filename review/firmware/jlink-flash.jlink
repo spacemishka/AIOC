@@ -1,0 +1,10 @@
+si SWD
+speed 1000
+device STM32F373CC
+connect
+erase
+loadbin aioc-fw-1.4.1.bin, 0x08000000
+verifybin aioc-fw-1.4.1.bin, 0x08000000
+r
+g
+qc

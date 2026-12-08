@@ -1,0 +1,7 @@
+﻿MPN,LCSC (JLC),Gehaeuse,Strom,Lager JLC,Preis USD,Verfuegbarkeit,Bemerkung
+SGM2036-3.3YUDH4G/TR,C81114,UTDFN-1x1-4L,300 mA,JLC 14.349,"0,2601",LCSC/JLC only — TME nur SOT-23-5,Referenz im aktuellen Layout
+TLV77333PDQNR,C22427618,X2SON-4 1x1 (DQN),300 mA,JLC 96,"0,0659",TI — bei Digi-Key/Arrow/Mouser/Farnell gelistet,"Drop-in: Pin 1 OUT, 2 GND, 3 EN, 4 IN, 5 EP, Raster 0,65, EP 0,48"
+TPTLV77333PDQNR,C55191455,DFN-4 1x1,300 mA,JLC 10.000,"0,0608","Tech Public (Klon) — nur LCSC/sekorm, nicht bei westlichen Distributoren","gleiche Bauform wie TLV77333PQNR, Ersatz bei Engpass"
+TLV77333PDBVR,C32445874,SOT-23-5,300 mA,JLC 475,"0,0572","TI, ueberall breit verfuegbar",braucht neues Layout (SOT-23-5)
+AP7365-33WG-7,C150742,SOT-25 (SOT-23-5),600 mA,JLC 2.888,"0,3047","Diodes, TME fuehrt die Familie",braucht neues Layout
+AP7365-33YG-13,C5209393,SOT-89-3,600 mA,JLC 3,"0,2488","Diodes — kein EN-Pin, 4,5x4 mm",passt nicht in den U1-Slot

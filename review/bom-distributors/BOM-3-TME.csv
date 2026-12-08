@@ -1,0 +1,21 @@
+Referenz,Anzahl,Wert,Herstellernummer (MPN),Hersteller,Gehaeuse,TME Bestellnummer,Link,Status,Hinweis
+"R1,R10,R11,R18,R19,R4",6,1.5K,0603WAF1501T5E,UNI-ROYAL(Uniroyal Elec),0603,0603WAF1501T5E,https://www.tme.com/us/en-us/details/0603waf1501t5e/smd-resistors/royalohm/,exakt,
+"R15,R17,R3,R8,R9",5,100R,0603WAF1000T5E,UNI-ROYAL(Uniroyal Elec),0603,0603WAF1000T5E,https://www.tme.com/us/en-us/details/0603waf1000t5e/smd-resistors/royalohm/,exakt,
+"C12,C15,C16,C3,C8,C9",6,100n,CC0603KRX7R9BB104,YAGEO,0603,CC0603KRX7R9BB104,https://www.tme.com/us/en-us/details/cc0603krx7r9bb104/mlcc-smd-capacitors/yageo/,exakt,
+"R12,R13",2,22R,0603WAF220JT5E,UNI-ROYAL(Uniroyal Elec),0603,0603WAF220JT5E,https://www.tme.com/ca/en/details/0603waf220jt5e/smd-resistors/royalohm/,exakt,
+"C1,C2",2,22p/NP0,CL10C220JB8NNNC,Samsung Electro-Mechanics,0603,CL10C220JB8NNNC,https://www.tme.com/us/en-us/details/cl10c220jb8nnnc/mlcc-smd-capacitors/samsung/,exakt,
+R2,1,4.7K,0603WAF4701T5E,UNI-ROYAL(Uniroyal Elec),0603,0603WAF4701T5E,https://www.tme.com/us/en-us/details/0603waf4701t5e/smd-resistors/royalohm/,exakt,
+C11,1,4.7n/NP0,0603B472K500NT,FH (Guangdong Fenghua Advanced Tech),0603,CL10B472KB8NNNC,https://www.tme.eu/de/details/cl10b472kb8nnnc/mlcc-smd-capacitors/samsung/,"exakt: Samsung 4,7nF 50V X7R",
+"C10,C13,C14,C4,C5,C6,C7",7,4.7u/10V/X5R,CL10A475KO8NNNC,Samsung Electro-Mechanics,0603,CL10A475KO8NNNC,https://www.tme.com/us/en-us/details/cl10a475ko8nnnc/mlcc-smd-capacitors/samsung/,exakt,
+"R14,R16,R5,R6,R7",5,5.1K,0603WAF5101T5E,UNI-ROYAL(Uniroyal Elec),0603,0603WAF5101T5E,https://www.tme.com/us/en-us/details/0603waf5101t5e/smd-resistors/royalohm/,exakt,
+"FB1,FB2",2,600R@100MHz,GZ1608D601TF,Sunlord,0603,MMZ1608B601CTDH5,https://www.tme.eu/de/details/mmz1608b601ctdh5/ferrite-beads/tdk/,ersatz: TDK 600R@100MHz 0603 500mA,
+Y1,1,8MHz/20pF,X50328MSB2GI,YXC Crystal Oscillators,SMD5032-2P,532S-8.000MAAK-T,https://www.tme.eu/de/details/532s-8.000maak-t/resonators-and-generators/qst/qt532s-8-000maak-t/,ersatz,"XG1EL89CSI-111YLC-8M (C5280575) ist technisch dasselbe Bauteil (YXC, 8 MHz, 20 pF, 5032, 2 Pads, +-10/20 ppm), aber Extended. C115962 ist Base - kein Zusatzentgelt, 510.000 Stueck."
+Q1,1,BC847BS,"BC847BS,115",Nexperia,TSSOP-6,"BC847BS,115",https://www.tme.com/us/en-us/details/bc847bs.115/npn-smd-transistors/nexperia/bc847bs-115/,exakt,
+J2,1,Conn_01x07_Male,,,PinHeader_1x07_P1.27mm_Vertical,,https://www.tme.eu/de/katalog/?search=pin+header+1.27mm+7+pin,nicht im Sortiment / nicht verifiziert,"Stiftleiste 1x07 RM 1,27 mm THT - kein MPN im Projekt, Handloetung."
+D1,1,GREEN,19-217/GHC-YN1P2B18X/6T,Everlight Elec,0603,LTST-C190KGKT,https://www.tme.eu/de/details/ltst-c190kgkt/smd-colour-leds/liteon/,"ersatz: Lite-On 0603 gruen, gleiche Serie wie die rote LED","JLC-Bestand 0 - Ersatz noetig (gruene 0603-LED, z.B. Lite-On LTST-C191KGKT)."
+"D3,D4",2,N.M.,,,LED_0603_1608Metric,,,kein Bauteil / nicht bestueckt,N.M. - nicht bestueckt.
+D2,1,RED,KT-0603R,Hubei KENTO Elec,0603,LTST-C190KRKT,https://www.tme.eu/de/details/ltst-c190krkt/smd-colour-leds/liteon/,"ersatz: Lite-On 0603 rot, gleiche Serie wie die gruene LED",
+"U1,U3",2,SGM2036-3.3,SGM2036-3.3YUDH4G/TR,SGMICRO,UTDFN-1x1-4L,SGM2036-3.3YN5G/TR,https://www.tme.eu/de/details/sgm2036-3.3yn5g_tr/ldo-fixed-voltage-regulators/sg-micro-corp/,"ersatz: SOT-23-5, nicht UDFN",
+U2,1,STM32F373CCTx,STM32F373CCT6,STMicroelectronics,LQFP-48(7x7),STM32F373CCT6,https://www.tme.eu/de/details/stm32f373cct6/st-microcontrollers/stmicroelectronics/,"verifiziert: Haupttyp, 256 kB Flash","Haupttyp seit 18.11.2026: TME fuehrt nur den CCT6, LCSC 170 Stueck. Pin- und footprintgleich zum CBT6, nur doppelter Flash (SRAM unveraendert 32 kB). Alte Nummer C1337334 (CBT6) bleibt als Alternative guenstiger."
+"H1,H2",2,ToolingHole,,,TOOLING-HOLE,,,kein Bauteil / nicht bestueckt,"Tooling-Hole, kein Bauteil."
+J1,1,USB4105-GF-A,GT-USB-7010ASV,G-Switch,SMD,USB4105-GF-A,https://www.tme.eu/de/details/usb4105-gf-a/usb-ieee1394-connectors/gct/,"exakt: GCT USB4105, passt zum Footprint USB_C_Receptacle_GCT_USB4105-xx-A","Wertfeld im Projekt sagt USB4105-GF-A, die LCSC-Nummer C2988369 ist GT-USB-7010ASV."
