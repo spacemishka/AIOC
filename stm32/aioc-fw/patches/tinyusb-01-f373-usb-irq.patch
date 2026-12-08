@@ -1,0 +1,22 @@
+diff --git a/src/portable/st/stm32_fsdev/fsdev_stm32.h b/src/portable/st/stm32_fsdev/fsdev_stm32.h
+index 99fe8d5..2e425b8 100644
+--- a/src/portable/st/stm32_fsdev/fsdev_stm32.h
++++ b/src/portable/st/stm32_fsdev/fsdev_stm32.h
+@@ -227,9 +227,17 @@ static const IRQn_Type fsdev_irq[] = {
+     USBWakeUp_IRQn,
+   #elif CFG_TUSB_MCU == OPT_MCU_STM32F3
+     // USB remap handles dcd functions
++    // F373/F378 haben eigene USB-Vektoren; dort teilen sich USB und CAN NICHT
++    // die Interrupts (im Gegensatz zu F302/F303).
++    #if defined(STM32F373xC) || defined(STM32F378xx)
++    USB_HP_IRQn,
++    USB_LP_IRQn,
++    USBWakeUp_IRQn,
++    #else
+     USB_HP_CAN_TX_IRQn,
+     USB_LP_CAN_RX0_IRQn,
+     USBWakeUp_IRQn,
++    #endif
+   #elif CFG_TUSB_MCU == OPT_MCU_STM32G0
+     #ifdef STM32G0B0xx
+     USB_IRQn,

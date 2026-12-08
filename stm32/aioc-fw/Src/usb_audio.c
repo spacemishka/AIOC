@@ -7,6 +7,15 @@
 #include "cos.h"
 #include <math.h>
 
+#if defined(STM32F373xC)
+/* Der F373 hat nur einen 12-Bit-ADC (ADC1) und keinen OPAMP/PGA.
+ * Die Verstaerkung des Mikrofoneingangs erfolgt daher digital im ADC-Interrupt. */
+#define AIOC_ADC_IRQn        ADC1_IRQn
+static uint8_t rxSoftwareGain = 1;
+#else
+#define AIOC_ADC_IRQn        ADC1_2_IRQn
+#endif
+
 /* The one and only supported sample rate */
 #define DEFAULT_SAMPLE_RATE   	48000
 /* This is feedback average responsivity with a denominator of 65536 */
@@ -530,7 +539,7 @@ bool tud_audio_tx_done_pre_load_cb(uint8_t rhport, uint8_t itf, uint8_t ep_in, u
 
         RX_Config(rxGain);
 
-        NVIC_EnableIRQ(ADC1_2_IRQn);
+        NVIC_EnableIRQ(AIOC_ADC_IRQn);
         microphoneState = STATE_RUN;
 
         /* Update debug register */
@@ -632,7 +641,7 @@ bool tud_audio_set_itf_close_EP_cb(uint8_t rhport, tusb_control_request_t const 
     switch (itf) {
     case ITF_NUM_AUDIO_STREAMING_IN:
         /* Microphone channel has been stopped */
-        NVIC_DisableIRQ(ADC1_2_IRQn);
+        NVIC_DisableIRQ(AIOC_ADC_IRQn);
         microphoneState = STATE_OFF;
 
         /* Update debug register */
@@ -731,6 +740,41 @@ TU_ATTR_FAST_FUNC void tud_audio_feedback_interval_isr(uint8_t func_id, uint32_t
     settingsRegMap[SETTINGS_REG_INFO_AUDIO15] = ((uint32_t) speakerFeedbackMax         << SETTINGS_REG_INFO_AUDIO15_PLAYFBMAX_OFFS) & SETTINGS_REG_INFO_AUDIO15_PLAYFBMAX_MASK;
 }
 
+static void ADC_Handle_Sample (int16_t sample)
+{
+    /* Automatic COS */
+    uint16_t cosThreshold = (settingsRegMap[SETTINGS_REG_VCOS_LVLCTRL] & SETTINGS_REG_VCOS_LVLCTRL_THRSHLD_MASK) >> SETTINGS_REG_VCOS_LVLCTRL_THRSHLD_OFFS;
+
+    if (!microphoneMute[1] && ( (sample > cosThreshold) || (sample < -cosThreshold) )) {
+        /* Reset timeout and make sure timer is enabled */
+        TIM17->EGR = TIM_EGR_UG; /* Generate an update event in the timer */
+    }
+
+    /* Get volume */
+    uint16_t volume = !microphoneMute[1] ? microphoneLinVolume[1] : 0;
+
+    /* Scale with 16-bit unsigned volume and round */
+    sample = (int16_t) (((int32_t) sample * volume + (sample > 0 ? 32768 : -32768)) / 65536);
+
+    /* Store in FIFO */
+    tud_audio_write (&sample, sizeof(sample));
+}
+
+#if defined(STM32F373xC)
+void ADC1_IRQHandler (void)
+{
+    if (ADC1->SR & ADC_SR_EOC) {
+        int16_t sample = (int16_t) (((int32_t) ADC1->DR - 32768) & 0xFFFFU);
+
+        /* Digitale Verstaerkung als Ersatz fuer den PGA des F302 */
+        int32_t scaled = (int32_t) sample * (int32_t) rxSoftwareGain;
+        if (scaled > 32767)  scaled = 32767;
+        if (scaled < -32768) scaled = -32768;
+
+        ADC_Handle_Sample((int16_t) scaled);
+    }
+}
+#else
 void ADC1_2_IRQHandler (void)
 {
     if ( (ADC1->ISR & ADC_ISR_EOS) || (ADC2->ISR & ADC_ISR_EOS) ) {
@@ -747,24 +791,10 @@ void ADC1_2_IRQHandler (void)
             sample = ((int32_t) ADC2->DR - 32768) & 0xFFFFU;
         }
 
-        /* Automatic COS */
-        uint16_t cosThreshold = (settingsRegMap[SETTINGS_REG_VCOS_LVLCTRL] & SETTINGS_REG_VCOS_LVLCTRL_THRSHLD_MASK) >> SETTINGS_REG_VCOS_LVLCTRL_THRSHLD_OFFS;
-
-        if (!microphoneMute[1] && ( (sample > cosThreshold) || (sample < -cosThreshold) )) {
-            /* Reset timeout and make sure timer is enabled */
-            TIM17->EGR = TIM_EGR_UG; /* Generate an update event in the timer */
-        }
-
-        /* Get volume */
-        uint16_t volume = !microphoneMute[1] ? microphoneLinVolume[1] : 0;
-
-        /* Scale with 16-bit unsigned volume and round */
-        sample = (int16_t) (((int32_t) sample * volume + (sample > 0 ? 32768 : -32768)) / 65536);
-
-        /* Store in FIFO */
-        tud_audio_write (&sample, sizeof(sample));
+        ADC_Handle_Sample(sample);
     }
 }
+#endif
 
 void TIM6_DAC_IRQHandler(void)
 {
@@ -975,6 +1005,47 @@ static void Timer_DAC_Init(void)
 
 static void ADC_Init(void)
 {
+#if defined(STM32F373xC)
+    /* F373: ein einzelner 12-Bit-ADC auf Kanal 5 (PA5, direkt vom Eingangsnetz),
+     * getriggert von TIM3_TRGO, linksbuendige Daten wie beim F302. */
+    __HAL_RCC_ADC1_CLK_ENABLE();
+
+    /* ADC-Takt = PCLK2 / 2 */
+    RCC->CFGR = (RCC->CFGR & ~RCC_CFGR_ADCPRE) | RCC_CFGR_ADCPRE_0;
+
+    ADC1->CR1 = 0x00;
+    ADC1->CR2 = 0x00;
+    ADC1->CR2 |= ADC_CR2_ADON;
+
+    /* Einschwingzeit abwarten */
+    for (volatile uint32_t i = 0; i < 2000; i++) {
+        ;
+    }
+
+    /* Kalibrierung */
+    ADC1->CR2 |= ADC_CR2_RSTCAL;
+    while (ADC1->CR2 & ADC_CR2_RSTCAL)
+        ;
+    ADC1->CR2 |= ADC_CR2_CAL;
+    while (ADC1->CR2 & ADC_CR2_CAL)
+        ;
+
+    /* Maximale Samplerzeit fuer Kanal 5 */
+    ADC1->SMPR2 = (0x7 << ADC_SMPR2_SMP5_Pos);
+
+    /* Regulaere Sequenz: nur Kanal 5 */
+    ADC1->SQR3 = (5 << ADC_SQR3_SQ1_Pos);
+    ADC1->SQR2 = 0x00;
+    ADC1->SQR1 = (0 << ADC_SQR1_L_Pos);
+
+    /* Externer Trigger TIM3_TRGO (EXTSEL = 4), linksbuendig */
+    ADC1->CR2 |= ADC_CR2_ALIGN | ADC_CR2_EXTSEL_2 | ADC_CR2_EXTTRIG;
+
+    /* Interrupt bei Ende der Conversion */
+    ADC1->CR1 |= ADC_CR1_EOCIE;
+
+    NVIC_SetPriority(ADC1_IRQn, AIOC_IRQ_PRIO_AUDIO);
+#else
     /* We use two ADCs. ADC1 is used, when OPAMP(PGA) is used. Otherwise ADC2 with direct hardware connection is used */
     __HAL_RCC_ADC1_CLK_ENABLE();
     __HAL_RCC_ADC2_CLK_ENABLE();
@@ -1021,6 +1092,7 @@ static void ADC_Init(void)
     ADC2->IER = ADC_IER_EOSIE;
 
     NVIC_SetPriority(ADC1_2_IRQn, AIOC_IRQ_PRIO_AUDIO);
+#endif
 }
 
 static void DAC_Init(void)
@@ -1036,6 +1108,11 @@ static void DAC_Init(void)
 
 static void RX_Config(usb_audio_rxgain_t rxGain)
 {
+#if defined(STM32F373xC)
+    /* Kein OPAMP/PGA auf dem F373: Verstaerkung digital im ADC-Interrupt */
+    static const uint8_t gainTable[] = {1, 2, 4, 8, 16};
+    rxSoftwareGain = (rxGain <= USB_AUDIO_RXGAIN_16X) ? gainTable[rxGain] : 1;
+#else
     /* Disable OPAMPs */
     OPAMP1->CSR = 0x00;
     OPAMP2->CSR = 0x00;
@@ -1089,6 +1166,7 @@ static void RX_Config(usb_audio_rxgain_t rxGain)
         if (ADC2->CR & ADC_CR_ADSTART)      ADC2->CR |= ADC_CR_ADSTP;
         if (!(ADC1->CR & ADC_CR_ADSTART))   ADC1->CR |= ADC_CR_ADSTART;
     }
+#endif
 }
 
 static void TX_Config(usb_audio_txboost_t txBoost)

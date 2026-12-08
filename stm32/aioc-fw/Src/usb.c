@@ -100,7 +100,9 @@ void USB_Reset(void)
 
 void USB_Init(void)
 {
+#if !defined(STM32F373xC)
     __HAL_REMAPINTERRUPT_USB_ENABLE();
+#endif
     __HAL_RCC_USB_CLK_ENABLE();
 
     GPIO_Init();
