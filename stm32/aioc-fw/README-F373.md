@@ -87,3 +87,16 @@ kein Descriptor wurde beantwortet.
 Behoben durch einen F373-Zweig in der IRQ-Liste (`#if defined(STM32F373xC) ...`), der
 `USB_HP_IRQn`/`USB_LP_IRQn` freigibt. Die Handler selbst (`USB_HP_IRQHandler`,
 `USB_LP_IRQHandler` in `Src/usb.c`) passen zur F373-Vektortabelle.
+
+## Frischer Klon: was zu tun ist
+
+Das TinyUSB-Untermodul braucht nach dem Auschecken einen Patch (siehe oben, IRQ-Liste):
+
+    git submodule update --init
+    git -C stm32/aioc-fw/Middlewares/Third-Party/tinyusb \
+        apply ../../patches/../patches/tinyusb-01-f373-usb-irq.patch
+    python build_f373.py
+
+Der Patch liegt unter `stm32/aioc-fw/patches/tinyusb-01-f373-usb-irq.patch`; ohne ihn
+schaltet der Treiber auf dem F373 CAN- und CEC-Interrupts frei statt der USB-Vektoren,
+und das Gerät bleibt stumm (Code 43).
