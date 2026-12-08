@@ -94,7 +94,7 @@ Das TinyUSB-Untermodul braucht nach dem Auschecken einen Patch (siehe oben, IRQ-
 
     git submodule update --init
     git -C stm32/aioc-fw/Middlewares/Third-Party/tinyusb \
-        apply ../../patches/../patches/tinyusb-01-f373-usb-irq.patch
+        apply ../../../patches/tinyusb-01-f373-usb-irq.patch
     python build_f373.py
 
 Der Patch liegt unter `stm32/aioc-fw/patches/tinyusb-01-f373-usb-irq.patch`; ohne ihn
