@@ -1,0 +1,86 @@
+# ---------------------------------------------------------------------------
+# AIOC – Ignorierliste
+# Getrackt werden Quellen, KiCad-Projekte, Dokumentation und Prüfberichte.
+# Alles, was sich aus den Quellen erzeugen lässt, bleibt draußen.
+# ---------------------------------------------------------------------------
+
+# --- Firmware-Bauausgaben ---------------------------------------------------
+build*/
+*.o
+*.elf
+*.hex
+*.map
+*.su
+*.d
+*.lst
+*.bin
+!review/firmware/*.bin
+
+# --- KiCad: lokaler Zustand und Sicherungen --------------------------------
+*.kicad_prl
+*.kicad_prl.lock
+fp-info-cache
+*-backups/
+*.bak
+*.FCBak
+*.kicad_pcb-bak
+_autosave-*
+*.lck
+~*.lck
+
+# --- Fertigungsdaten (per kicad-cli jederzeit neu erzeugbar) ---------------
+**/gerber/
+*.gtl
+*.gbl
+*.gko
+*.g1
+*.g2
+*.g3
+*.gbr
+*.gbrjob
+*.drl
+*.gts
+*.gbs
+*.gto
+*.gbo
+*.gtp
+*.gbp
+*.gm1
+*.zip
+
+# --- Gehäuse: aus gehaeuse.py regenerierbar --------------------------------
+case/*.stl
+case/*.FCStd
+case/*.png
+case/__pycache__/
+
+# --- Prüfberichte: Bilder und Tabellen sind Ableitungen --------------------
+review/**/*.png
+review/**/*.xlsx
+review/**/*.html
+
+# --- Fremdwerkzeuge (nicht ins Repo) --------------------------------------
+review/firmware/tools/
+*.exe
+*.dll
+*.chm
+
+# --- Python ----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- IDE / Betriebssystem --------------------------------------------------
+.metadata/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# --- Sonstiges -------------------------------------------------------------
+*.log
+*.tmp
+*.orig
+*.rej
